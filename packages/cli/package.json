@@ -5,8 +5,8 @@
   "private": true,
   "main": "src/index.ts",
   "scripts": {
-    "start": "ts-node src/index.ts",
-    "build": "tsc",
+    "start": "node init && ts-node src/index.ts",
+    "build": "node init && tsc",
     "lint": "tsc --noEmit && eslint src"
   },
   "dependencies": {
